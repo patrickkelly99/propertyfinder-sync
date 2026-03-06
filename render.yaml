@@ -1,0 +1,14 @@
+services:
+  - type: cron
+    name: propertyfinder-monday-sync
+    runtime: node
+    schedule: "0 4 * * *"   # 8:00 AM Dubai time (UTC+4)
+    buildCommand: npm install
+    startCommand: node src/sync.js
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false          # You'll enter this manually in Render dashboard
+      - key: MONDAY_API_KEY
+        sync: false          # You'll enter this manually in Render dashboard
+      - key: TZ
+        value: Asia/Dubai

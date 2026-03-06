@@ -1,0 +1,16 @@
+{
+  "name": "propertyfinder-monday-sync",
+  "version": "1.0.0",
+  "description": "Daily sync of PropertyFinder commercial listings to monday.com — Maguire & Co",
+  "main": "src/sync.js",
+  "scripts": {
+    "start": "node src/sync.js",
+    "sync": "node src/sync.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

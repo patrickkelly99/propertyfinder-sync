@@ -1,0 +1,11 @@
+# Railway deployment config
+# This file tells Railway to run the sync on a schedule
+
+[deploy]
+startCommand = "node src/sync.js"
+healthcheckPath = "/"
+
+# Cron: run every day at 8:00 AM Dubai time (04:00 UTC)
+[cron]
+schedule = "0 4 * * *"
+command = "node src/sync.js"
